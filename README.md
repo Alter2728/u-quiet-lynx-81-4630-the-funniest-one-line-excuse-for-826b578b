@@ -4,9 +4,10 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/Alter2728/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b)
 [![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/Alter2728/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b)
 
-One-line excuse for forgetting a birthday: giving you a head start on
-being the younger-looking one. `main.py` writes the line to
-`/output/entry.txt`.
+A single-line excuse for a forgotten birthday, framed as a favour:
+the delay supposedly gives the birthday person a head start on being
+the younger-looking one. Running `main.py` emits that line into
+`/output/entry.txt` for the sealed gate and the pairwise judge.
 
 ## Run it
 
